@@ -1,0 +1,371 @@
+aluno_id,aluno_nome,disciplina_codigo,disciplina_nome,professor,turma,semestre,carga_horaria_total_ha,frequencia_minima_pct,limite_faltas_ha,data_aula,horas_aula,presenca,horas_ausentes,motivo,plano_ensino_origem
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-03,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-10,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-17,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-24,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-31,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-14,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-21,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-28,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-05,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-19,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-26,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-09,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-16,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-23,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-06,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-13,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-20,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-27,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-03,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-10,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-17,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-24,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-08,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-15,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-22,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-29,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-05,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-12,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-19,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-26,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-04,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-11,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-18,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-25,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-01,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-15,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-22,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-06,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-20,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-27,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-03,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-10,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-17,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-24,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-06,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-13,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-20,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-26,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-27,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-02,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-03,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-09,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-10,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-16,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-17,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-23,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-24,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-07,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-08,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-14,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-15,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-21,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-22,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-28,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-29,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-04,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-11,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-12,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-18,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-01,Isaque,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-25,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-03,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-10,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-17,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-24,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-31,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-14,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-21,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-28,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-05,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-19,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-26,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-09,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-16,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-23,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-06,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-13,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-20,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-27,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-03,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-10,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-17,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-24,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-08,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-15,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-22,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-29,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-05,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-12,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-19,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-26,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-04,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-11,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-18,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-25,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-01,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-15,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-22,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-06,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-20,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-27,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-03,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-10,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-17,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-24,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-06,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-13,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-20,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-26,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-27,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-02,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-03,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-09,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-10,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-16,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-17,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-23,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-24,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-07,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-08,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-14,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-15,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-21,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-22,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-28,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-29,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-04,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-11,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-12,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-18,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-02,Ana Beatriz Souza,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-25,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-03,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-10,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-17,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-24,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-31,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-14,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-21,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-28,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-05,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-19,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-26,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-09,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-16,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-23,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-06,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-13,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-20,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-27,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-03,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-10,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-17,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-24,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-08,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-15,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-22,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-29,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-05,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-12,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-19,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-26,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-04,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-11,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-18,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-25,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-01,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-15,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-22,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-06,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-20,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-27,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-03,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-10,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-17,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-24,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-06,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-13,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-19,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-20,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-26,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-27,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-02,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-03,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-09,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-10,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-16,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-17,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-23,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-24,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-07,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-08,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-14,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-15,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-21,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-22,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-28,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-29,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-04,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-05,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-11,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-12,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-18,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-03,Carlos Eduardo Lima,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-25,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-03,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-10,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-17,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-24,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-31,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-14,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-21,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-28,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-05,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-19,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-26,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-09,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-16,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-23,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-06,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-13,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-20,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-27,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-03,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-10,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-17,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-24,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-08,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-15,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-22,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-29,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-05,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-12,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-19,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-26,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-04,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-11,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-18,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-25,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-01,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-15,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-22,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-06,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-20,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-27,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-03,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-10,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-17,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-24,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-05,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-06,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-13,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-20,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-26,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-27,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-02,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-03,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-09,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-10,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-16,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-17,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-23,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-24,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-07,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-08,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-14,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-15,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-21,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-22,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-28,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-29,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-04,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-11,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-12,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-18,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-04,Pedro Henrique Alves,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-25,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-03,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-10,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-17,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-24,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-08-31,4,F,4,Ausência registrada,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-14,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-21,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-09-28,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-05,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-19,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-10-26,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-09,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-16,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,PSI143,Métodos e Ferramentas de Engenharia de Software,Evandro Alberto Zatti,U + A + B,2026/2,80,75,20,2026-11-23,4,P,0,,BSI_PE_Metodos e Ferramentas de Engenharia de Software_2026_2.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-06,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-13,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-20,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-08-27,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-03,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-10,4,F,4,Ausência registrada,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-17,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-09-24,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-08,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-15,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-22,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-10-29,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-05,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-12,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-19,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,BSI-BD,Banco de Dados,Cristina Verçosa Pérez Barrios de Souza,U,2026/2,80,75,20,2026-11-26,4,P,0,,Plano de ensino PUCPR - BSI -BD - 2026-02.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-04,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-11,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-18,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-08-25,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-01,6,F,6,Ausência registrada,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-15,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-09-22,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-06,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-20,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-10-27,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-03,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-10,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-17,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,PSI159,Programação Orientada a Objetos,Marina de Lara,U,2026/2,120,75,30,2026-11-24,6,P,0,,PSI159 - Programação Orientada a Objetos.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-06,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-13,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-20,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-26,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-08-27,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-02,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-03,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-09,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-10,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-16,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-17,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-23,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-09-24,2,F,2,Ausência registrada,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-07,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-08,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-14,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-15,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-21,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-22,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-28,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-10-29,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-04,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-05,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-11,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-12,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-18,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-19,2,P,0,,_PE Mobile Development Android.pdf
+aluno-demo-05,Mariana Ferreira,BSI-MOB,Mobile Development: Android,Geucimar Briatore,"A, B e U",2026/2,80,75,20,2026-11-25,2,P,0,,_PE Mobile Development Android.pdf
